@@ -222,7 +222,7 @@ jobs:
 
   build-mac-silicon:
     name: build-mac-silicon
-    runs-on: macos-14 # Uses Apple Silicon runner
+    runs-on: macos-15 #macos-14 # Uses Apple Silicon runner
 
     steps:
       - uses: actions/checkout@main
