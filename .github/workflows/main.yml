@@ -286,7 +286,7 @@ jobs:
           path: /Users/runner/work/UltimMC/build/dist
 
   build-mac-silicon:
-    name: build-mac
+    name: build-mac-silicon
     runs-on: macos-14 # Uses Apple Silicon runner
 
     steps:
