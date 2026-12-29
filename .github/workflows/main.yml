@@ -132,8 +132,8 @@ jobs:
           cd zlib
           C:\msys64\usr\bin\wget.exe -O zlib.zip https://downloads.sourceforge.net/project/gnuwin32/zlib/1.2.3/zlib-1.2.3-bin.zip
           C:\msys64\usr\bin\wget.exe -O zliblibs.zip https://downloads.sourceforge.net/project/gnuwin32/zlib/1.2.3/zlib-1.2.3-lib.zip
-          unzip zlib.zip
-          unzip zliblibs.zip
+          tar -xf zlib.zip
+          tar -xf zliblibs.zip
 
       - name: Setup OpenSSL
         run: |
